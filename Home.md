@@ -5,7 +5,7 @@ Welcome to the knowledge wiki!
 - SCM
   - [Pro Git](https://book.git-scm.com/book/en/v2)
 - shell
-  - [[z shel lifecycle]]
+  - [[z shell lifecycle]]
 - shell custom prompt
   - [[z shell custom prompt]]
   - [[bash shell custom prompt]]
