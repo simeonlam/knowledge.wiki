@@ -4,3 +4,4 @@ Welcome to the knowledge wiki!
   - [[Scan repo secret]]
 - SCM
   - [Pro Git](https://book.git-scm.com/book/en/v2)
+- [[z shell]]
