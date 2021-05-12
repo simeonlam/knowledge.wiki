@@ -1,4 +1,4 @@
-my promp
+my prompt
 ```
 export PS1="\n
 \$(show_k8s_info) github:[\$(github_config)] repo:[\$(repo_name)] fluxNS:[\$(flux_namespace)]\n
