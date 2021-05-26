@@ -10,6 +10,6 @@ Welcome to the knowledge wiki!
   - [[z shell custom prompt]]
   - [[bash shell custom prompt]]
 - bot
-  - [[telegram]]
-  - [[signal]]
-  - [[slack]]
+  - [[telegram-bot]]
+  - [[signal-bot]]
+  - [[slack-bot]]
