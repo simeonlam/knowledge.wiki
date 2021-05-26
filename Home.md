@@ -9,3 +9,7 @@ Welcome to the knowledge wiki!
 - shell custom prompt
   - [[z shell custom prompt]]
   - [[bash shell custom prompt]]
+- bot
+  - [[telegram]]
+  - [[signal]]
+  - [[slack]]
