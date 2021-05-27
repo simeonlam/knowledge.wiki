@@ -9,6 +9,8 @@ Welcome to the knowledge wiki!
 - shell custom prompt
   - [[z shell custom prompt]]
   - [[bash shell custom prompt]]
+- command
+  - [[xargs]]
 - bot
   - [[telegram-bot]]
   - [[signal-bot]]
