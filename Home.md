@@ -17,3 +17,4 @@ Welcome to the knowledge wiki!
   - [[slack-bot]]
 - package management
   - [[npm]]
+- [[AWS config]]
