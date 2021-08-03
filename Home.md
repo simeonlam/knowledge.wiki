@@ -18,3 +18,4 @@ Welcome to the knowledge wiki!
 - package management
   - [[npm]]
 - [[AWS config]]
+- [gravatar.com](https://gravatar.com/)
