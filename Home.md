@@ -19,3 +19,4 @@ Welcome to the knowledge wiki!
   - [[npm]]
 - [[AWS config]]
 - [gravatar.com](https://gravatar.com/)
+- [[raspberry pi 4]]
