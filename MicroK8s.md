@@ -23,6 +23,7 @@ sudo snap install microk8s --classic
 
 - add alias
 ```
+sudo snap alias microk8s.kubectl kubectl
 sudo snap alias microk8s.kubectl k
 ```
 
