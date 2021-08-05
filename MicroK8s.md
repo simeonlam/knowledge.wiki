@@ -1,6 +1,9 @@
 
-# [MicroK8s](https://ubuntu.com/tutorials/how-to-kubernetes-cluster-on-raspberry-pi)
+### reference
+- [ubuntu guide](https://ubuntu.com/tutorials/how-to-kubernetes-cluster-on-raspberry-pi)
+- [kubernetes.io](https://kubernetes.io/blog/2019/11/26/running-kubernetes-locally-on-linux-with-microk8s/)
 
+### init setup
 - prepare cgroup config
 ```
 sudo vi /boot/firmware/cmdline.txt
