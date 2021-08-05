@@ -17,6 +17,7 @@ Welcome to the knowledge wiki!
   - [[slack-bot]]
 - package management
   - [[npm]]
+  - [[homebrew]]
 - [[AWS config]]
 - [gravatar.com](https://gravatar.com/)
 - [[raspberry pi 4]]
