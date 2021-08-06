@@ -20,5 +20,6 @@ Welcome to the knowledge wiki!
   - [[homebrew]]
 - [[AWS config]]
 - [gravatar.com](https://gravatar.com/)
+- [[k8s incident]]
 - [[raspberry pi 4]]
   - [[MicroK8s]]
