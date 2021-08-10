@@ -23,3 +23,5 @@ Welcome to the knowledge wiki!
 - [[k8s incident]]
 - [[raspberry pi 4]]
   - [[MicroK8s]]
+- mac
+  - [[brewfile]]
