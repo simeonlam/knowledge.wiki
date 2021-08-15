@@ -25,3 +25,4 @@ Welcome to the knowledge wiki!
   - [[MicroK8s]]
 - mac
   - [[brewfile]]
+- [[fishing]]
