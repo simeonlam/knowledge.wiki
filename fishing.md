@@ -1,3 +1,16 @@
+## index
+- [釣竿調性](釣竿調性)
+- [釣竿長度](釣竿長度)
+- [魚絲拉力參考](魚絲拉力參考)
+- [魚鈎大小](魚鈎大小)
+- [魚絞](魚絞)
+- [魚竿種類](魚竿種類)
+- [繩結](繩結)
+- 鉛
+- 浮波
+- 布繩
+- [checklist](checklist)
+
 ### 釣竿調性
 |釣竿調性|比例|
 |---|---|
@@ -18,7 +31,8 @@
 |6.3|21|
 |7.2|24|
 
-### 魚絲拉力參考 [reference from here](https://daigobangblog.pixnet.net/blog/post/278617224)
+### 魚絲拉力參考
+[reference from here](https://daigobangblog.pixnet.net/blog/post/278617224)
 |線號|直徑|拉力值|
 |---|---|---|
 |#0.4|0.105mm|0.61kg|
@@ -31,7 +45,8 @@
 |#2.5|0.261mm|7.8kg|
 |#3.0|0.286mm|8.54kg|
 
-### 魚鈎大小 [reference from here](https://daigobangblog.pixnet.net/blog/post/278617224)
+### 魚鈎大小
+[reference from here](https://daigobangblog.pixnet.net/blog/post/278617224)
 |魚重量|金柚|新關東|伊豆|伊勢尼|西流鈎|
 |---|---|---|---|---|---|
 |1g|1|0.1|3|2|2|
@@ -47,3 +62,58 @@
 |2500g|||12|10||
 |4000g||||11||
 |5000g||||12||
+
+### 魚絞
+- 橫式
+
+  最普通，可以好平，最易用，有
+
+- 直式
+
+  貴，超易炸絲，技術要求高，未知有咩好處，捲絲多過釣
+
+### 魚竿種類
+- 手排
+
+  成本最低，但捲線好煩
+
+- 手竿
+
+  手竿專指竿梢裝線的近釣用手持的竿。(齊竿線釣法)
+
+- 投竿
+
+  投得遠 (打沉底用) (試過加浮波玩，好鬼遠，睇到眼都盲)
+
+- 筏竿（筏仔）
+
+  通常得2節，長度較短，比較靈活 (魚排用，拖假蝦釣大尾魷，未中過)
+
+- [路亞竿](https://kknews.cc/zh-hk/news/p6m24a2.html)
+
+  [入門教學](https://kknews.cc/zh-hk/life/oppqlqm.html)
+
+  (未玩過/吾記得，有機會先再寫) (專業釣魚，太多野要睇，得閒有機會先睇)
+
+- [磯竿](https://el1a41.pixnet.net/blog/post/55601190)
+
+  (未玩過/吾記得，有機會先再寫) (專業釣魚，太多野要睇，得閒有機會先睇)
+
+### 繩結
+- [link](https://blog.decathlon.tw/diao-yu-ru-he-cheng-gong-da-hao-diao-yu-sheng-jie)
+- [link2](https://kknews.cc/zh-hk/news/gny4ay.html)
+
+### checklist
+- 魚竿
+- 魚絞 (optional)
+- 毛巾 (解魚用)
+- 止血鉗 (解魚用)
+- 手套 (解魚用)
+- 膠袋/雪櫃 (帶走魚獲用) (optional)
+- 剪刀 (剪魚絲。。。)
+- 魚鈎
+- 鉛 (optional)
+- 浮波 (optional)
+- 魚絲 (主絲加子線)
+- 水
+- 魚餌
