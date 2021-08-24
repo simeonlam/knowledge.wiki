@@ -1,0 +1,1 @@
+https://apple.stackexchange.com/questions/154292/iterm-going-one-word-backwards-and-forwards
