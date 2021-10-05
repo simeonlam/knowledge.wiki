@@ -1,0 +1,1 @@
+https://smartbear.com/learn/automated-testing/software-testing-methodologies/
