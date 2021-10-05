@@ -15,6 +15,7 @@ Welcome to the knowledge wiki!
   - [[telegram-bot]]
   - [[signal-bot]]
   - [[slack-bot]]
+  - [[gitlab-bot]]
 - package management (https://deps.dev/)
   - [[npm]]
   - [[homebrew]]
