@@ -6,9 +6,9 @@ Welcome to the knowledge wiki!
   - [Pro Git](https://book.git-scm.com/book/en/v2)
 - shell
   - [[z shell lifecycle]]
-- shell custom prompt
-  - [[z shell custom prompt]]
-  - [[bash shell custom prompt]]
+  - shell custom prompt
+    - [[z shell custom prompt]]
+    - [[bash shell custom prompt]]
 - command
   - [[xargs]]
 - bot
