@@ -20,7 +20,6 @@ Welcome to the knowledge wiki!
   - [[npm]]
   - [[homebrew]]
 - [[AWS config]]
-- [gravatar.com](https://gravatar.com/)
 - kubenetes
   - [[k8s incident]]
   - [[handle deprecated api]]
