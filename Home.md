@@ -21,7 +21,9 @@ Welcome to the knowledge wiki!
   - [[homebrew]]
 - [[AWS config]]
 - [gravatar.com](https://gravatar.com/)
-- [[k8s incident]]
+- kubenetes
+  - [[k8s incident]]
+  - [[handle deprecated api]]
 - [[raspberry pi 4]]
   - [[MicroK8s]]
 - mac
