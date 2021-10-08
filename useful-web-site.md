@@ -1,1 +1,4 @@
-https://alternativeto.net/
+
+- https://alternativeto.net
+
+- https://gravatar.com
