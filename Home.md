@@ -23,6 +23,7 @@ Welcome to the knowledge wiki!
 - kubenetes
   - [[k8s incident]]
   - [[handle deprecated api]]
+  - [[authenticate s3 bucket]]
 - [[raspberry pi 4]]
   - [[MicroK8s]]
 - mac
