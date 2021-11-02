@@ -11,6 +11,7 @@ Welcome to the knowledge wiki!
     - [[bash shell custom prompt]]
 - command
   - [[xargs]]
+  - [[awk]]
 - bot
   - [[telegram-bot]]
   - [[signal-bot]]
