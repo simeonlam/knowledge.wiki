@@ -12,6 +12,7 @@ Welcome to the knowledge wiki!
 - command
   - [[xargs]]
   - [[awk]]
+  - [[curl]]
 - bot
   - [[telegram-bot]]
   - [[signal-bot]]
