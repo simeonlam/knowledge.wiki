@@ -26,6 +26,7 @@ Welcome to the knowledge wiki!
   - [[k8s incident]]
   - [[handle deprecated api]]
   - [[authenticate s3 bucket]]
+  - [[plugins]]
 - [[raspberry pi 4]]
   - [[MicroK8s]]
 - mac
