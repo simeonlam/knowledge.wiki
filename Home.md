@@ -1,5 +1,7 @@
 Welcome to the knowledge wiki!
 
+- IoT
+  - [[Humidity sensor]]
 - security
   - [[Scan repo secret]]
 - SCM
