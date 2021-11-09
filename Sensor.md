@@ -1,2 +1,3 @@
 - [Buzzer](https://www.circuitbasics.com/how-to-use-active-and-passive-buzzers-on-the-arduino/)
 - [Humidity](https://www.circuitbasics.com/how-to-set-up-the-dht11-humidity-sensor-on-an-arduino/)
+- [Light sensor](https://arduinogetstarted.com/tutorials/arduino-light-sensor)
