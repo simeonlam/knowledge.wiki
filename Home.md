@@ -3,6 +3,10 @@ Welcome to the knowledge wiki!
 - IoT
   - [[Sensor]]
   - [[Humidity sensor]]
+- service provider
+  - [[docker registory]]
+  - [cloud mac mini](https://www.macstadium.com/)
+  - [[CI platform]]
 - security
   - [[Scan repo secret]]
 - SCM
