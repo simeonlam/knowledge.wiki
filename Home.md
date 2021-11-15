@@ -30,6 +30,7 @@ Welcome to the knowledge wiki!
   - [[homebrew]]
 - [[AWS config]]
 - kubenetes
+  - helm template engine - [sprig](http://masterminds.github.io/sprig/)
   - [[k8s incident]]
   - [[handle deprecated api]]
   - [[authenticate s3 bucket]]
