@@ -16,7 +16,7 @@ Welcome to the knowledge wiki!
   - shell custom prompt
     - [[z shell custom prompt]]
     - [[bash shell custom prompt]]
-- command
+- [[command]]
   - [[xargs]]
   - [[awk]]
   - [[curl]]
