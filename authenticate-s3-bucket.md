@@ -1,4 +1,4 @@
-- 
+- [nginx custom module docker image](https://hub.docker.com/r/cahva/nginx-awsauth)
 - [Keycloak setup](https://carlosedp.medium.com/adding-authentication-to-your-kubernetes-front-end-applications-with-keycloak-6571097be090)
 - [oauth setup](https://carlosedp.medium.com/adding-authentication-to-kubernetes-app-using-keycloak-and-the-new-oauth2-proxy-7ccc5304dfe4)
 
