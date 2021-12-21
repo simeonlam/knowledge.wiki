@@ -3,6 +3,7 @@ Welcome to the knowledge wiki!
 - IoT
   - [[Sensor]]
   - [[Humidity sensor]]
+- [[chrome plugin]]
 - service provider
   - [[docker registory]]
   - [cloud mac mini](https://www.macstadium.com/)
