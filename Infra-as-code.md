@@ -1,3 +1,21 @@
+- Infra as code的主要解決問題
+- 減少人為錯誤
+  - 重複部署
+  - 錯誤刪除
+- 提升效率
+  - 同樣的人手去管理更多的基礎建設
+  - module增加去重用可能性
+  - 為自動化提供可行性
+  - 更快去部署新資源
+- 部署前可加入測試減少錯誤發生
+- 加快部署時間，減少系統不可用時間（downtime）
+- 加速部署新環境，例如重建新stg底層時只用了少於一天的時間
+- 最終可以交給開發決定環境的新增與移除，用完即棄的環境
+- 容易控制各環境config的一致性
+- 增加文字描述的可能性，不在只是Tag，可以加入readme 或commit msg，從而更容易於日後理解該行動背後的原因
+- 在部署前可以加入安全測試
+
+reference
 - [Infrastructure as Code: 9 Benefits & 4 IaC Tools](https://datafloq.com/read/infrastructure-code-benefits-tools/11355)
 - [Infrastructure-as-code 如何改善我們的生活品質？](https://medium.com/kkstream/infrastructure-as-code-%E5%A6%82%E4%BD%95%E6%94%B9%E5%96%84%E6%88%91%E5%80%91%E7%9A%84%E7%94%9F%E6%B4%BB%E5%93%81%E8%B3%AA-ee11e9d67b71)
 - [甚麼是基礎架構即代碼（Infrastructure as Code）？ trendmicro](https://www.trendmicro.com/zh_hk/what-is/cloud-security/infrastructure-as-code.html)
