@@ -1,5 +1,6 @@
 Welcome to the knowledge wiki!
 
+- [[Infra as code]]
 - IoT
   - [[Sensor]]
   - [[Humidity sensor]]
