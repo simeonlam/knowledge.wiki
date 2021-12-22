@@ -1,0 +1,4 @@
+- [Infrastructure as Code: 9 Benefits & 4 IaC Tools](https://datafloq.com/read/infrastructure-code-benefits-tools/11355)
+- [Infrastructure-as-code 如何改善我們的生活品質？](https://medium.com/kkstream/infrastructure-as-code-%E5%A6%82%E4%BD%95%E6%94%B9%E5%96%84%E6%88%91%E5%80%91%E7%9A%84%E7%94%9F%E6%B4%BB%E5%93%81%E8%B3%AA-ee11e9d67b71)
+- [甚麼是基礎架構即代碼（Infrastructure as Code）？ trendmicro](https://www.trendmicro.com/zh_hk/what-is/cloud-security/infrastructure-as-code.html)
+- [什么是基础架构即代码（IaC）？redhat](https://www.redhat.com/zh/topics/automation/what-is-infrastructure-as-code-iac)
