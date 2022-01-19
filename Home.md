@@ -15,6 +15,7 @@ Welcome to the knowledge wiki!
   - [Pro Git](https://book.git-scm.com/book/en/v2)
 - shell
   - [[z shell lifecycle]]
+  - [oh my zsh](https://ohmyz.sh/#install)
   - shell custom prompt
     - [[z shell custom prompt]]
     - [[bash shell custom prompt]]
