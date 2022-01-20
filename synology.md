@@ -1,0 +1,1 @@
+- [nginx template](https://community.synology.com/enu/forum/1/post/129245)
