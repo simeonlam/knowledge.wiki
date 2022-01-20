@@ -44,3 +44,4 @@ Welcome to the knowledge wiki!
   - [[brewfile]]
 - [[useful web site]]
 - [[fishing]]
+- [[synology]]
