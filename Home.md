@@ -38,6 +38,7 @@ Welcome to the knowledge wiki!
   - [[handle deprecated api]]
   - [[authenticate s3 bucket]]
   - [[plugins]]
+  - [[minikube on m1]]
 - [[raspberry pi 4]]
   - [[MicroK8s]]
 - mac
