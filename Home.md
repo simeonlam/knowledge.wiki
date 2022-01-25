@@ -43,6 +43,7 @@ Welcome to the knowledge wiki!
   - [[MicroK8s]]
 - mac
   - [[brewfile]]
+  - [[m1]]
 - [[useful web site]]
 - [[fishing]]
 - [[synology]]
