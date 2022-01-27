@@ -28,6 +28,7 @@ Welcome to the knowledge wiki!
   - [[signal-bot]]
   - [[slack-bot]]
   - [[gitlab-bot]]
+  - [[teams webhook]]
 - package management (https://deps.dev/)
   - [[npm]]
   - [[homebrew]]
