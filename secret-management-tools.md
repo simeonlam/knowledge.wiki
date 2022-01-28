@@ -4,3 +4,4 @@
 - https://www.lastpass.com/
 - https://github.com/dani-garcia/vaultwarden
 - https://bitwarden.com/
+- https://www.vaultproject.io/
