@@ -2,3 +2,5 @@
 - https://secrethub.io
 - https://1password.com/
 - https://www.lastpass.com/
+- https://github.com/dani-garcia/vaultwarden
+- https://bitwarden.com/
