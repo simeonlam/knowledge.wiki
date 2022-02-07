@@ -9,6 +9,8 @@ Welcome to the knowledge wiki!
   - [[docker registory]]
   - [cloud mac mini](https://www.macstadium.com/)
   - [[CI platform]]
+- CI tools
+  - [[jenkins]]
 - CD tools
   - [[fastlane]]
 - security
