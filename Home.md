@@ -11,6 +11,7 @@ Welcome to the knowledge wiki!
   - [[CI platform]]
 - CI tools
   - [[jenkins]]
+  - [[travis ci cli]]
 - CD tools
   - [[fastlane]]
 - security
