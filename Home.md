@@ -9,6 +9,9 @@ Welcome to the knowledge wiki!
   - [[docker registory]]
   - [cloud mac mini](https://www.macstadium.com/)
   - [[CI platform]]
+- mobile signing
+  - [[iOS signing]]
+  - [[android signing]]
 - CI tools
   - [[jenkins]]
   - [[travis ci cli]]
