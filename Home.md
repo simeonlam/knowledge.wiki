@@ -4,6 +4,8 @@ Welcome to the knowledge wiki!
 - IoT
   - [[Sensor]]
   - [[Humidity sensor]]
+- cloud
+  - [[landing zone]]
 - [[chrome plugin]]
 - service provider
   - [[docker registory]]
