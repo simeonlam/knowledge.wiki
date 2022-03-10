@@ -6,7 +6,7 @@ Welcome to the knowledge wiki!
   - [[Humidity sensor]]
 - language
   - go lang
-    - [[build go]]
+    - [build go](https://stackoverflow.com/questions/55631569/go-mod-cannot-find-module-providing-package)
 - cloud
   - [[landing zone]]
 - [[chrome plugin]]
