@@ -19,6 +19,7 @@ Welcome to the knowledge wiki!
   - [[travis ci cli]]
 - CD tools
   - [[fastlane]]
+  - [[gitlab]]
 - security
   - [[Scan repo secret]]
 - SCM
