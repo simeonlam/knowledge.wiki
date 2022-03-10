@@ -9,3 +9,9 @@ https://dotblogs.com.tw/stanley14/2018/08/04/Jenkins_O365_MSTeams
 - [example](https://stackoverflow.com/questions/56853198/teams-invoke-webrequest-sending-base64-string-png-to-teams)
 
 ### [post msg from jenkins to webhook](https://identicalcloud.com/blog/how-to-send-notification-to-microsoft-teams-from-jenkins/)
+
+### test with curl
+```
+curl -H 'Content-Type: application/json' -d '{"text": "Hello from: simeon"}' ${webhook_url}
+
+```
