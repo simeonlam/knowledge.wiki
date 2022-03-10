@@ -4,6 +4,9 @@ Welcome to the knowledge wiki!
 - IoT
   - [[Sensor]]
   - [[Humidity sensor]]
+- language
+  - go lang
+    - [[build go]]
 - cloud
   - [[landing zone]]
 - [[chrome plugin]]
