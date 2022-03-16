@@ -23,6 +23,8 @@ Welcome to the knowledge wiki!
 - CD tools
   - [[fastlane]]
   - [[gitlab]]
+- virtual machine
+  - [[vboxmanage]]
 - security
   - [[Scan repo secret]]
 - SCM
