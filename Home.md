@@ -24,7 +24,7 @@ Welcome to the knowledge wiki!
   - [[fastlane]]
   - [[gitlab]]
 - virtual machine
-  - [[vboxmanage]]
+  - [vboxmanage](https://blog.scottlowe.org/2016/11/10/intro-to-vbox-cli/)
 - security
   - [[Scan repo secret]]
 - SCM
