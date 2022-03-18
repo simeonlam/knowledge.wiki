@@ -7,6 +7,8 @@ url: http://localhost:8080
 # tunnel: x-xxxx-xxx-xxxxx-xxxxxx
 tunnel: jenkins
 credentials-file: /Users/simeon/.cloudflared/xxxxx.json
+loglevel: debug
+protocol: http2
 ```
 
 - cmd
