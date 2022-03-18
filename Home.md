@@ -57,6 +57,7 @@ Welcome to the knowledge wiki!
   - [[authenticate s3 bucket]]
   - [[plugins]]
   - [[minikube on m1]]
+- [[openshift OCP / OKD]]
 - [[raspberry pi 4]]
   - [[MicroK8s]]
 - mac
