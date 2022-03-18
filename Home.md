@@ -60,6 +60,7 @@ Welcome to the knowledge wiki!
   - [[plugins]]
   - [[minikube on m1]]
 - [[openshift OCP / OKD]]
+  - [[coreos]]
 - [[raspberry pi 4]]
   - [[MicroK8s]]
 - mac
