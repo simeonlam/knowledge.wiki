@@ -8,3 +8,12 @@ url: http://localhost:8080
 tunnel: jenkins
 credentials-file: /Users/simeon/.cloudflared/xxxxx.json
 ```
+
+- cmd
+```
+brew install cloudflared
+cloudflared tunnel login
+cloudflared --hostname jenkins.mydomain.com --url http://localhost:8080
+cloudflared tunnel list
+cloudflared tunnel run
+```
