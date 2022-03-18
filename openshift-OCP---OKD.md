@@ -3,6 +3,7 @@
 - [aliyun oss util](https://github.com/aliyun/ossutil)
 - [okd installer download](https://github.com/openshift/okd/releases)
 - [oc cheat sheet](https://livebook.manning.com/book/openshift-in-action/oc-cheat-sheet/)
+- [filetranspiler](https://github.com/ashcrow/filetranspiler)
 
 -  journalctl -u kubelet
 
@@ -14,8 +15,16 @@
 - [在阿里云ECS上进行openshift4.5裸机安装](https://zhuanlan.zhihu.com/p/344592833)
 - [OKD 4.6 安裝經驗總結](https://www.gushiciku.cn/pl/grCd/zh-hk)
 - [How to Install and Deploy Red Hat OpenShift Container Platform 4.6 on Alibaba Cloud](https://www.alibabacloud.com/blog/597646?spm=a3c0i.23458820.2359477120.19.5cb96e9bETXxam)
-
 - [installing-platform-agnostic](https://docs.okd.io/latest/installing/installing_platform_agnostic/installing-platform-agnostic.html)
+- [okd installation](https://www.okd.io/installation/)
+- [aliyun openshift intro](https://www.alibabacloud.com/solutions/redhat-openshift#J_9314960840)
+- [blog Alibaba Cloud Red Hat OpenShift Container Platform 4.6 Deployment Guide](https://www.alibabacloud.com/blog/alibaba-cloud-red-hat-openshift-container-platform-4-6-deployment-guide_597599)
+- [blog How to Install and Deploy Red Hat OpenShift Container Platform 4.6 on Alibaba Cloud](https://www.alibabacloud.com/blog/597646)
+- [使用Terraform一键部署OpenShift](https://www.alibabacloud.com/help/zh/doc-detail/155176.htm?spm=a3c0i.23458820.2359477120.9.5cb96e9bETXxam)
+- [port info](https://docs.okd.io/latest/installing/installing_platform_agnostic/installing-platform-agnostic.html)
+- []()
+- []()
+- []()
 - []()
 - []()
 - []()
