@@ -2,7 +2,7 @@
 ](https://techoverflow.net/2021/06/14/a-simple-coreos-config-for-beginners-with-password-login/)
 - [fedora coreos doc](https://docs.fedoraproject.org/en-US/fedora-coreos/authentication/)
 - [coreos ignition](https://coreos.github.io/ignition/examples/)
-- []()
+- [fcos image list](https://builds.coreos.fedoraproject.org/browser?stream=stable&arch=x86_64)
 - []()
 - []()
 - []()
