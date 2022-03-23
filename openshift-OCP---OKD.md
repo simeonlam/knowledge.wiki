@@ -22,7 +22,7 @@
 - [blog How to Install and Deploy Red Hat OpenShift Container Platform 4.6 on Alibaba Cloud](https://www.alibabacloud.com/blog/597646)
 - [使用Terraform一键部署OpenShift](https://www.alibabacloud.com/help/zh/doc-detail/155176.htm)
 - [port info](https://docs.okd.io/latest/installing/installing_platform_agnostic/installing-platform-agnostic.html)
-- []()
+- [installation troubleshooting](https://docs.openshift.com/container-platform/4.10/installing/installing-troubleshooting.html)
 - []()
 - []()
 - []()
