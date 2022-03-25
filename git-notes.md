@@ -12,3 +12,10 @@ git clean -d -x -f
 ```
 git filter-branch --tree-filter 'rm -f ${large file path}' HEAD
 ```
+
+### [fix] git branch -a don't print in console
+https://stackoverflow.com/a/48370253
+```
+git config --global pager.branch false
+git config --global pager.tag false 
+```
