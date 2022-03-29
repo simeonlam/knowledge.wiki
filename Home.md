@@ -69,3 +69,5 @@ Welcome to the knowledge wiki!
 - [[useful web site]]
 - [[fishing]]
 - [[synology]]
+- SSL
+  - [debug tools - ssl lab](https://www.ssllabs.com/)
