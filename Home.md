@@ -20,9 +20,11 @@ Welcome to the knowledge wiki!
 - CI tools
   - [[jenkins]]
   - [[travis ci cli]]
+  - [[openshift pipeline]]
 - CD tools
   - [[fastlane]]
   - [[gitlab]]
+  - [openshift gitops - argoCD operator](https://docs.openshift.com/container-platform/4.9/cicd/gitops/installing-openshift-gitops.html)
 - vpn
   - [[cloudflare access]]
 - virtual machine
