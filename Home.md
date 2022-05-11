@@ -63,6 +63,7 @@ Welcome to the knowledge wiki!
   - [[minikube on m1]]
 - [[openshift OCP / OKD]]
   - [[coreos]]
+  - [[create user with htpasswd]]
 - [[raspberry pi 4]]
   - [[MicroK8s]]
 - mac
