@@ -2,6 +2,7 @@ Welcome to the knowledge wiki!
 
 - [[Infra as code]]
 - IoT
+  - [[esp8266 CP2102]]
   - [[Sensor]]
   - [[Humidity sensor]]
 - language
