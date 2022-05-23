@@ -1,0 +1,2 @@
+- [windows-subsystem-for-linux](https://www.makeuseof.com/enable-windows-subsystem-for-linux/)
+- [install linux distribution](https://docs.microsoft.com/en-us/learn/modules/get-started-with-windows-subsystem-for-linux/2-enable-and-install)
