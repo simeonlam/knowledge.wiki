@@ -70,6 +70,7 @@ Welcome to the knowledge wiki!
 - mac
   - [[brewfile]]
   - [[m1]]
+- [[windows 10]]
 - [[useful web site]]
 - [[fishing]]
 - [[synology]]
