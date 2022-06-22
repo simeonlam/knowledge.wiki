@@ -18,6 +18,7 @@ Welcome to the knowledge wiki!
 - mobile signing
   - [[iOS signing]]
   - [[android signing]]
+  - [[clean up script]]
 - CI tools
   - [[jenkins]]
   - [[travis ci cli]]
