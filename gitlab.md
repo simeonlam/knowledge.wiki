@@ -11,3 +11,10 @@ gitlab-rails console
 
 Send-MailMessage -From 'simeon@simeon.com <simeon@simeon.com>' -To 'simeon@simeon.com <simeon@simeon.com>' -Subject 'Test mail' -SMTPServer 'smtp server'
 ```
+
+### gitlab cache problem
+```
+Admin -> CI/CD -> Continuous Integration and Deployment -> Default artifacts expiration => 30 day >>> 12h
+ref: https://www.cnblogs.com/hahaha111122222/p/15207203.html
+```
+![image](https://user-images.githubusercontent.com/2637396/179880585-47b1e4a2-2cf7-46b3-87d6-87e066d3b753.png)
