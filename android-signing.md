@@ -1,3 +1,6 @@
+### cmd to verify aab, apk and keystore finger print
+https://developers.google.com/android/guides/client-auth
+
 ### verify sign key and upload key in play store
 Open Play Console and go to the Play App Signing page (Release > Setup > App integrity)
 
