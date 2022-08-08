@@ -12,3 +12,8 @@ openssl x509 -in certificate.crt -modulus -noout
 openssl rsa -in certificate.key  -noout -modulus
 
 ```
+
+### cert need add x permission to cert and key
+```
+chmod 755 private-rsa.key cert.crt
+```
