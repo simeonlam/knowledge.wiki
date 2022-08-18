@@ -18,3 +18,7 @@ Admin -> CI/CD -> Continuous Integration and Deployment -> Default artifacts exp
 ref: https://www.cnblogs.com/hahaha111122222/p/15207203.html
 ```
 ![image](https://user-images.githubusercontent.com/2637396/179880585-47b1e4a2-2cf7-46b3-87d6-87e066d3b753.png)
+
+
+### gitalb approval
+https://about.gitlab.com/blog/2020/02/20/protecting-manual-jobs/
