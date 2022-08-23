@@ -15,10 +15,12 @@ Welcome to the knowledge wiki!
   - [[docker registory]]
   - [cloud mac mini](https://www.macstadium.com/)
   - [[CI platform]]
-- mobile signing
-  - [[iOS signing]]
-  - [[android signing]]
-  - [[clean up script]]
+- mobile
+  - [[certificate pinning]]
+  - signing
+    - [[iOS signing]]
+    - [[android signing]]
+    - [[clean up script]]
 - CI tools
   - [[jenkins]]
   - [[travis ci cli]]
