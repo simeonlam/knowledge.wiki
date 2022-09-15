@@ -65,6 +65,7 @@ Welcome to the knowledge wiki!
   - [[authenticate s3 bucket]]
   - [[plugins]]
   - [[minikube on m1]]
+  - [[minikube microkkube compare]]
 - [[openshift OCP / OKD]]
   - [[coreos]]
   - [[create user with htpasswd]]
