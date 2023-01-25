@@ -25,6 +25,19 @@ curl -X "POST" "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage" \
 }'
 ```
 
+##### post with groovy
+```
+def sendAlert = { msg ->
+    def token = "xxxxxxxxx"
+    def telegramURL = "https://api.telegram.org/$token/sendMessage"
+    def chatId = "-xxxxxxxxxxx"
+    
+    sh """
+    curl -d '{"chat_id": "${chatId}","text": "${msg}"}' -H 'Content-Type: application/json' -X POST ${telegramURL}
+    """
+}
+```
+
 ##### via GET API
 ```
 curl "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage?chat_id=${CHAT_ID}&disable_web_page_preview=1&parse_mode=Markdown&text='test%20via%20get'"
