@@ -3,13 +3,17 @@
 - command to create bot `/newbot`
 - input bot title
 - input bot username
-- store return HTTP API `BOT_TOKEN`
+- store return HTTP API `BOT_TOKEN` [eg: 1234567890:AABBcdefgxxxxxxxxxx]
 - start chat with telegram bot `http://t.me/{bot username}`
-- sent some message to new bot for prepare response of `getUpdates`
+- Create new group and invite new create bot to share message to others
+- sent some message to new bot for prepare response of `getUpdates` to get chatId 
 
 ### use API to get status
 ```
 curl "https://api.telegram.org/bot${BOT_TOKEN}/getUpdates"
+
+.result[].my_chat_member:.chat.id
+# group start with -
 ```
 
 ### sendMessage 
@@ -44,5 +48,5 @@ curl "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage?chat_id=${CHAT_ID}&di
 ```
 
 ### reference
-- https://solvit.io/0f9c61a
+- https://marketingliveincode.com/classification/marketing/97
 
