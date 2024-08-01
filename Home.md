@@ -60,6 +60,7 @@ Welcome to the knowledge wiki!
 - [[AWS config]]
 - kubenetes
   - helm template engine - [sprig](http://masterminds.github.io/sprig/)
+  - UI dashboard (https://headlamp.dev/)
   - [[k8s incident]]
   - [[handle deprecated api]]
   - [[authenticate s3 bucket]]
