@@ -11,6 +11,9 @@ Welcome to the knowledge wiki!
 - cloud
   - [[landing zone]]
 - [[chrome plugin]]
+- Observability
+  - [[alloy]]
+  - [[grafana]]
 - service provider
   - [[docker registory]]
   - [cloud mac mini](https://www.macstadium.com/)
